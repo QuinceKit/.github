@@ -9,7 +9,7 @@ app still means rebuilding the system image.
 
 | Repository | What it is |
 | --- | --- |
-| [dev-kit](https://github.com/QuinceKit/dev-kit) | Start here: setup, the device manager and an example app |
+| `dev-kit` | Setup, the device manager and an example app. Not public yet |
 | [hakios-xnu-kernel](https://github.com/QuinceKit/hakios-xnu-kernel/tree/qemu-ios26) | The kernel, its loader and the image builders. A fork of [oosexgang/hakios-xnu-kernel](https://github.com/oosexgang/hakios-xnu-kernel); our work is on the branch `qemu-ios26` |
 
 Nothing of Apple's is distributed here: you bring your own iOS files and SDK, and their licences apply to you.

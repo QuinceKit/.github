@@ -9,9 +9,9 @@ It is an early experiment. Seen on an x86-64 laptop with an NVIDIA GPU, with iOS
 - iOS and the apps are drawn on the computer's GPU.
 - A cold start takes some minutes, a saved device about 20 seconds.
 - Camera (a picture, a test pattern or a webcam), sound, motion sensors, rotation and battery level are set from Linux.
+- Apps record video with sound, at 27 to 30 pictures a second.
 
-Not good yet: videos an app records with sound have too few pictures, and everything iOS runs is emulated, so it is
-slower than a phone. No other GPU or computer has been tried.
+Not good yet: everything iOS runs is emulated, so it is slower than a phone. No other GPU or computer has been tried.
 
 | Repository | What it is |
 | --- | --- |
